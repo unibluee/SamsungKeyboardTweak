@@ -1253,18 +1253,108 @@ public final class KeyboardHook implements IXposedHookLoadPackage {
             XposedBridge.log(TAG + ": hook xe.j label methods err: " + t);
         }
 
+        // Register custom bees inside BeeWorld.Y0(List) BEFORE sorting/placement so saved order
+        // is restored 100% natively without scrambling primaryBeeItems!
         try {
             Class<?> beeWorldCls = XposedHelpers.findClass(
                     "com.samsung.android.honeyboard.beehive.viewmodel.BeeWorld", cl);
-            XposedBridge.hookAllMethods(beeWorldCls, "U0", new XC_MethodHook() {
+            XposedHelpers.findAndHookMethod(beeWorldCls, "Y0", List.class, new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) {
+                    beeWorldRef = new WeakReference<>(param.thisObject);
+                    refreshSettings(false);
+                    if (!tradChineseShortcut || appContext == null) {
+                        return;
+                    }
+                    try {
+                        @SuppressWarnings("unchecked")
+                        List<Object> origBees = (List<Object>) param.args[0];
+                        if (origBees == null) {
+                            return;
+                        }
+                        if (tradBeeState == null) {
+                            tradBeeState = new CustomBeeState(BEE_ID_TRAD, LABEL_TRAD);
+                        }
+                        if (swipeBeeState == null) {
+                            swipeBeeState = new CustomBeeState(BEE_ID_SWIPE, LABEL_SWIPE);
+                        }
+                        boolean hasTrad = false;
+                        boolean hasSwipe = false;
+                        for (Object b : origBees) {
+                            if (b == null) continue;
+                            Object idObj = XposedHelpers.callMethod(b, "getBeeId");
+                            if (BEE_ID_TRAD.equals(idObj)) hasTrad = true;
+                            else if (BEE_ID_SWIPE.equals(idObj)) hasSwipe = true;
+                        }
+                        List<Object> augmented = new ArrayList<>(origBees.size() + 2);
+                        augmented.addAll(origBees);
+                        if (!hasTrad) {
+                            augmented.add(createCustomBeeProxy(appContext, cl, tradBeeState));
+                        }
+                        if (!hasSwipe) {
+                            augmented.add(createCustomBeeProxy(appContext, cl, swipeBeeState));
+                        }
+                        param.args[0] = augmented;
+                    } catch (Throwable t) {
+                        XposedBridge.log(TAG + ": BeeWorld.Y0 before inject err: " + t);
+                    }
+                }
+
                 @Override
                 protected void afterHookedMethod(MethodHookParam param) {
-                    beeWorldRef = new WeakReference<>(param.thisObject);
-                    registerCustomBeesInWorld(param.thisObject, cl);
+                    refreshSettings(false);
+                    if (!tradChineseShortcut || appContext == null) {
+                        return;
+                    }
+                    try {
+                        Object bw = param.thisObject;
+                        boolean addedAny = false;
+                        if (tradBeeState != null && XposedHelpers.callMethod(bw, "F", BEE_ID_TRAD) == null) {
+                            Object proxy = createCustomBeeProxy(appContext, cl, tradBeeState);
+                            if (Boolean.TRUE.equals(XposedHelpers.callMethod(bw, "p", proxy))) {
+                                addedAny = true;
+                            }
+                        }
+                        if (swipeBeeState != null && XposedHelpers.callMethod(bw, "F", BEE_ID_SWIPE) == null) {
+                            Object proxy = createCustomBeeProxy(appContext, cl, swipeBeeState);
+                            if (Boolean.TRUE.equals(XposedHelpers.callMethod(bw, "p", proxy))) {
+                                addedAny = true;
+                            }
+                        }
+                        if (addedAny) {
+                            XposedHelpers.callMethod(bw, "R0", "skt_init", Boolean.FALSE);
+                        }
+                    } catch (Throwable t) {
+                        XposedBridge.log(TAG + ": BeeWorld.Y0 after fallback err: " + t);
+                    }
                 }
             });
         } catch (Throwable t) {
-            XposedBridge.log(TAG + ": hook BeeWorld.U0 err: " + t);
+            XposedBridge.log(TAG + ": hook BeeWorld.Y0 err: " + t);
+        }
+
+        // Persist toolbar order immediately after any drag-and-drop reorder in e0.f(...)
+        try {
+            Class<?> e0Cls = XposedHelpers.findClass(
+                    "com.samsung.android.honeyboard.beehive.viewmodel.e0", cl);
+            XposedBridge.hookAllMethods(e0Cls, "f", new XC_MethodHook() {
+                @Override
+                protected void afterHookedMethod(MethodHookParam param) {
+                    if (!Boolean.TRUE.equals(param.getResult())) {
+                        return;
+                    }
+                    try {
+                        Object bw = beeWorldRef.get();
+                        if (bw != null) {
+                            XposedHelpers.setBooleanField(bw, "r", true);
+                            XposedHelpers.callMethod(bw, "R0", "skt_reorder", Boolean.FALSE);
+                        }
+                    } catch (Throwable ignored) {
+                    }
+                }
+            });
+        } catch (Throwable t) {
+            XposedBridge.log(TAG + ": hook e0.f persist err: " + t);
         }
 
         // Expand primary toolbar capacity from 7 up to 9 buttons & scale proportionally when > 7
