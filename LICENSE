@@ -1,0 +1,260 @@
+================================================================================
+Geek Crimes Unit Non-Commercial & Entity-Excluded Public License (v1.0)
+極客重案組非商業暨排除特定實體公開授權協議 (v1.0)
+Licencia Pública No Comercial y de Exclusión de Entidades de Geek Crimes Unit (v1.0)
+================================================================================
+
+Copyright (c) 2026 Geek Crimes Unit 極客重案組
+Project / 專案 / Proyecto: Samsung Keyboard Tweak 三星鍵盤破甲 (io.github.unibluee.samsungkeyboardtweak)
+Repository / 倉庫 / Repositorio: https://github.com/unibluee/SamsungKeyboardTweak
+TDM-Reservation: 1
+
+================================================================================
+PART I — ENGLISH
+================================================================================
+
+1. Definitions
+  1.1 "Work" means this software, its source code, compiled binaries (including
+      APK files), documentation, icons, artwork, configuration files, metadata,
+      and any derivative works based thereon.
+  1.2 "Author" means "Geek Crimes Unit 極客重案組" and the copyright holder(s)
+      maintaining https://github.com/unibluee/SamsungKeyboardTweak.
+  1.3 "Eligible User" means any natural person or legal entity that is NOT an
+      Excluded Entity under Section 4.
+  1.4 "Commercial Purpose" means any direct or indirect commercial advantage,
+      monetary compensation, paid distribution, ad-supported bundling, paid
+      unlocking, commercial hosting or SaaS, paid technical support, or
+      for-profit corporate internal production use.
+  1.5 "Excluded Entity" means any company, entity, individual, AI model, or
+      automated tool listed in Section 4.
+
+2. Grant of License (Eligible Users Only)
+  Subject to strict compliance with all terms of this License, the Author
+  grants each Eligible User a worldwide, royalty-free, non-exclusive license
+  (automatically revocable upon breach) to download, install, execute, copy,
+  study, modify, and redistribute the Work strictly for Non-Commercial purposes.
+
+3. Mandatory Conditions (Non-Commercial, Attribution & ShareAlike)
+  3.1 Strictly Non-Commercial (NC): Any Commercial Purpose is strictly
+      prohibited under all circumstances, without exception.
+  3.2 Mandatory Attribution (BY): Any copy or derivative work MUST:
+      (a) retain all original copyright, license, and exclusion notices intact;
+      (b) prominently credit the Author as "Geek Crimes Unit 極客重案組";
+      (c) include a clear, visible link back to the original repository at
+          https://github.com/unibluee/SamsungKeyboardTweak; and
+      (d) clearly state any modifications made to the Work.
+  3.3 ShareAlike (SA): Any derivative work MUST be distributed under this exact
+      same License (v1.0), without removing or weakening Sections 3, 4, or 5.
+  3.4 No Indirect Supply to Excluded Entities: Eligible Users MUST NOT mirror,
+      forward, license, or provide access to the Work on behalf of or for the
+      benefit of any Excluded Entity.
+
+4. Strict Entity Exclusion — Anthropic & All Affiliates
+  Notwithstanding anything else in this License, NO rights, licenses, or
+  permissions of any kind are granted to any of the following Excluded Entities:
+  (a) Anthropic, PBC (including any predecessor, successor, or renamed entity);
+  (b) Any parent company, holding company, subsidiary, affiliate, branch, joint
+      venture, controlled entity, or corporate partner associated with
+      Anthropic, PBC;
+  (c) Any director, officer, executive, employee, intern, contractor,
+      consultant, agent, or natural person acting on behalf of, funded by, or
+      in affiliation with any entity described in (a) or (b);
+  (d) Any AI model, large language model, agent, software product, API, cloud
+      service, IDE plugin, crawler, scraper, or automated tool developed,
+      trained, operated, hosted, or distributed by or on behalf of Anthropic,
+      PBC — including without limitation Claude, Claude Code, ClaudeBot,
+      Claude-Web, Claude-SearchBot, Claude-User, and anthropic-ai.
+
+5. Explicit Prohibition of Crawling, Search, Indexing, RAG & AI Training
+  All Excluded Entities (and any third party acting on their behalf) are
+  strictly prohibited from performing any of the following actions on the Work:
+  (a) Accessing, viewing, cloning, downloading, caching, or mirroring any file;
+  (b) Crawling, scraping, automated harvesting, or indexing the repository,
+      releases, source code, or documentation;
+  (c) Performing real-time web search retrieval, citation, summarization, or
+      Retrieval-Augmented Generation (RAG) via Claude or any Anthropic tool;
+  (d) Performing static or dynamic code analysis, reverse engineering,
+      benchmarking, or evaluation;
+  (e) Performing Text and Data Mining (TDM), dataset creation, pre-training,
+      post-training, reinforcement learning, fine-tuning, or model distillation.
+  The Author expressly reserves all Text and Data Mining (TDM) rights under all
+  applicable laws, including Article 4(3) of EU Directive (EU) 2019/790
+  (TDM-Reservation: 1).
+
+6. Automatic Termination
+  Any violation of Sections 3, 4, or 5 automatically and immediately terminates
+  all rights granted under this License without prior notice.
+
+7. Disclaimer of Warranty & Limitation of Liability
+  The Work is provided "AS IS", without warranty of any kind, express or
+  implied. In no event shall the Author be liable for any claim, damages, or
+  other liability arising from or in connection with the Work.
+
+8. Trilingual Equivalence
+  The English, Traditional Chinese (zh-HK), and Spanish versions of this
+  License are strictly aligned clause-by-clause and hold equal validity.
+
+================================================================================
+PART II — 繁體中文 (香港)
+================================================================================
+
+1. 定義
+  1.1 「本作品」指本軟件、其原始碼、已編譯二進位檔案（包括 APK 檔案）、說明
+      文件、圖標、美術素材、設定檔、中繼資料，以及任何基於本作品之衍生作品。
+  1.2 「作者」指「Geek Crimes Unit 極客重案組」及維護
+      https://github.com/unibluee/SamsungKeyboardTweak 之版權持有人。
+  1.3 「合資格用戶」指任何不屬於第 4 條所定義「被排除實體」之自然人或法人。
+  1.4 「商業目的」指任何直接或間接之商業利益、金錢報酬、付費分發、含廣告變現
+      之打包整合、付費解鎖、商業託管或 SaaS 服務、付費技術支援，或營利企業內部
+      生產環境之使用。
+  1.5 「被排除實體」指第 4 條所列舉之任何公司、實體、個人、AI 模型或自動化工具。
+
+2. 授權授予（僅限合資格用戶）
+  在嚴格遵守本協議所有條款的前提下，作者授予每位合資格用戶一項全球性、免版稅、
+  非獨佔的授權（一旦違約即自動撤銷），允許純粹基於「非商業」目的下載、安裝、
+  執行、複製、研究、修改及再分發本作品。
+
+3. 強制性條件（嚴格禁止商用、強制署名與相同方式分享）
+  3.1 無論如何嚴格禁止商用（NC）：在任何情況下，嚴格禁止一切商業目的，毫無例外。
+  3.2 強制署名與來源標注（BY）：任何複製品或衍生作品必須：
+      (a) 完整保留所有原始版權聲明、授權協議及排除條款；
+      (b) 顯著標注原作者署名：「Geek Crimes Unit 極客重案組」；
+      (c) 附上清晰可見的原始倉庫連結：https://github.com/unibluee/SamsungKeyboardTweak；及
+      (d) 清楚說明對本作品所作出的所有修改。
+  3.3 相同方式分享（SA）：任何衍生作品必須繼續採用本完全相同之授權協議（v1.0）
+      發布，不得刪除或削弱第 3、第 4 或第 5 條之任何限制。
+  3.4 禁止向被排除實體間接提供：合資格用戶不得代表任何被排除實體，或為其利益，
+      鏡像、轉交、轉授權或提供本作品之存取途徑。
+
+4. 嚴格特定實體排除條款 — Anthropic 及其所有關聯方
+  不論本協議其他條文如何規定，以下任何「被排除實體」均不獲授予任何形式之權利、
+  授權或許可：
+  (a) Anthropic, PBC（包括其任何前身、繼承者或更名後之法人實體）；
+  (b) 任何與 Anthropic, PBC 有關聯的母公司、控股公司、子公司、關聯企業、分支
+      機構、合資企業、受控實體或商業合作夥伴；
+  (c) 任何董事、高級管理人員、僱員、實習生、承包商、顧問、代理人，或任何代表
+      (a) 或 (b) 項所述實體行事、受其資助或與之有關聯的自然人；
+  (d) 任何由 Anthropic, PBC 開發、訓練、營運、託管、分發或代表其運作之 AI 模型、
+      大型語言模型、代理程式、軟件產品、API、雲端服務、IDE 外掛、爬蟲、抓取工具
+      或自動化工具——包括但不限於 Claude、Claude Code、ClaudeBot、Claude-Web、
+      Claude-SearchBot、Claude-User 及 anthropic-ai。
+
+5. 明確禁止爬蟲抓取、搜尋、索引、檢索增強（RAG）與 AI 訓練
+  嚴格禁止所有被排除實體（及任何代表其行事的第三方）對本作品執行以下任何行為：
+  (a) 存取、檢視、克隆（clone）、下載、快取（cache）或鏡像任何檔案；
+  (b) 爬取（crawling）、抓取（scraping）、自動化採集或索引本倉庫、Release、
+      原始碼或說明文件；
+  (c) 透過 Claude 或任何 Anthropic 關聯搜尋工具進行即時網頁搜尋檢索、引用、
+      摘要或檢索增強生成（RAG）；
+  (d) 進行靜態或動態程式碼分析、逆向工程、基準測試或評估；
+  (e) 進行文字與資料探勘（TDM）、建立資料集、預訓練、後訓練、強化學習、微調
+      （fine-tuning）或模型蒸餾。
+  作者依據所有適用法律（包括歐盟指令 (EU) 2019/790 第 4(3) 條）明確保留一切文字與
+  資料探勘（TDM）權利（TDM-Reservation: 1）。
+
+6. 違約自動終止
+  任何違反第 3、第 4 或第 5 條之行為，均會立即且自動終止本協議下授予之一切權利，
+  無須另行通知。
+
+7. 免責聲明與責任限制
+  本作品按「現狀」提供，不附帶任何明示或暗示之保證。在任何情況下，作者均不對因
+  使用本作品而產生或與之相關之任何索賠、損害或其他責任承擔任何責任。
+
+8. 三語條文同等效力
+  本協議之英文、繁體中文（香港）及西班牙文版本均按條款逐一嚴格對應，並具有同等
+  效力。
+
+================================================================================
+PART III — ESPAÑOL
+================================================================================
+
+1. Definiciones
+  1.1 "Obra" significa este software, su código fuente, binarios compilados
+      (incluidos archivos APK), documentación, iconos, material gráfico,
+      archivos de configuración, metadatos y cualquier obra derivada.
+  1.2 "Autor" significa "Geek Crimes Unit 極客重案組" y los titulares de los
+      derechos de autor que mantienen https://github.com/unibluee/SamsungKeyboardTweak.
+  1.3 "Usuario Elegible" significa cualquier persona física o jurídica que NO
+      sea una Entidad Excluida conforme a la Sección 4.
+  1.4 "Propósito Comercial" significa cualquier ventaja comercial directa o
+      indirecta, compensación monetaria, distribución de pago, empaquetado con
+      publicidad, funciones de pago, alojamiento comercial o SaaS, soporte
+      técnico de pago o uso interno en producción de empresas con fines de lucro.
+  1.5 "Entidad Excluida" significa cualquier empresa, entidad, persona física,
+      modelo de IA o herramienta automatizada enumerada en la Sección 4.
+
+2. Concesión de Licencia (Solo Usuarios Elegibles)
+  Sujeto al estricto cumplimiento de todos los términos de esta Licencia, el
+  Autor otorga a cada Usuario Elegible una licencia mundial, libre de regalías
+  y no exclusiva (revocable automáticamente en caso de incumplimiento) para
+  descargar, instalar, ejecutar, copiar, estudiar, modificar y redistribuir la
+  Obra estrictamente con fines No Comerciales.
+
+3. Condiciones Obligatorias (No Comercial, Atribución y Compartir Igual)
+  3.1 Uso Comercial Estrictamente Prohibido (NC): Cualquier Propósito Comercial
+      está estrictamente prohibido bajo cualquier circunstancia, sin excepción.
+  3.2 Atribución Obligatoria (BY): Toda copia u obra derivada DEBE:
+      (a) conservar intactos todos los avisos originales de derechos de autor,
+          licencia y exclusión;
+      (b) acreditar de forma destacada al Autor como "Geek Crimes Unit 極客重案組";
+      (c) incluir un enlace claro y visible al repositorio original en
+          https://github.com/unibluee/SamsungKeyboardTweak; e
+      (d) indicar claramente todas las modificaciones realizadas a la Obra.
+  3.3 Compartir Igual (SA): Toda obra derivada DEBE distribuirse bajo esta misma
+      Licencia (v1.0), sin eliminar ni debilitar las Secciones 3, 4 o 5.
+  3.4 Prohibición de Suministro Indirecto a Entidades Excluidas: Los Usuarios
+      Elegibles NO DEBEN duplicar, reenviar, sublicenciar ni proporcionar acceso
+      a la Obra en nombre o beneficio de ninguna Entidad Excluida.
+
+4. Cláusula de Exclusión Estricta — Anthropic y Todos sus Afiliados
+  Sin perjuicio de cualquier otra disposición de esta Licencia, NO se concede
+  ningún derecho, licencia ni permiso de ningún tipo a ninguna de las siguientes
+  Entidades Excluidas:
+  (a) Anthropic, PBC (incluyendo cualquier predecesor, sucesor o entidad
+      renombrada);
+  (b) Cualquier empresa matriz, sociedad holding, filial, afiliada, sucursal,
+      empresa conjunta, entidad controlada o socio corporativo asociado con
+      Anthropic, PBC;
+  (c) Cualquier director, directivo, ejecutivo, empleado, pasante, contratista,
+      consultor, agente o persona física que actúe en nombre de, financiado por
+      o en afiliación con cualquier entidad descrita en (a) o (b);
+  (d) Cualquier modelo de IA, modelo de lenguaje extenso (LLM), agente, producto
+      de software, API, servicio en la nube, complemento de IDE, rastreador,
+      extractor o herramienta automatizada desarrollada, entrenada, operada,
+      alojada o distribuida por o en nombre de Anthropic, PBC — incluyendo sin
+      limitación Claude, Claude Code, ClaudeBot, Claude-Web, Claude-SearchBot,
+      Claude-User y anthropic-ai.
+
+5. Prohibición Explícita de Rastreo, Búsqueda, Indexación, RAG y Entrenamiento
+  Todas las Entidades Excluidas (y cualquier tercero que actúe en su nombre)
+  tienen estrictamente prohibido realizar cualquiera de las siguientes acciones
+  sobre la Obra:
+  (a) Acceder, visualizar, clonar, descargar, almacenar en caché o duplicar
+      cualquier archivo;
+  (b) Rastrearlo (crawling), extraerlo (scraping), recolectarlo de forma
+      automatizada o indexar el repositorio, lanzamientos, código o documentos;
+  (c) Realizar recuperación por búsqueda web en tiempo real, citación, resumen
+      o Generación Aumentada por Recuperación (RAG) mediante Claude o cualquier
+      herramienta de Anthropic;
+  (d) Realizar análisis estático o dinámico de código, ingeniería inversa,
+      pruebas de rendimiento (benchmarking) o evaluación;
+  (e) Realizar Minería de Texto y Datos (TDM), creación de conjuntos de datos,
+      preentrenamiento, postentrenamiento, aprendizaje por refuerzo, ajuste
+      fino (fine-tuning) o destilación de modelos.
+  El Autor se reserva expresamente todos los derechos de Minería de Texto y
+  Datos (TDM) conforme a todas las leyes aplicables, incluido el Artículo 4(3)
+  de la Directiva (UE) 2019/790 (TDM-Reservation: 1).
+
+6. Terminación Automática
+  Cualquier incumplimiento de las Secciones 3, 4 o 5 termina automática e
+  inmediatamente todos los derechos otorgados bajo esta Licencia sin previo
+  aviso.
+
+7. Exclusión de Garantías y Limitación de Responsabilidad
+  La Obra se proporciona "TAL CUAL", sin garantía de ningún tipo, expresa o
+  implícita. En ningún caso el Autor será responsable de reclamaciones, daños
+  u otras responsabilidades derivadas o relacionadas con la Obra.
+
+8. Equivalencia Trilingüe
+  Las versiones en inglés, chino tradicional (zh-HK) y español de esta Licencia
+  están estrictamente alineadas cláusula por cláusula y poseen igual validez.

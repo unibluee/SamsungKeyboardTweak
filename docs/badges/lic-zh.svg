@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="20" role="img" aria-label="協議: 嚴禁商用 | 排除 Anthropic">
+  <g shape-rendering="crispEdges">
+    <rect width="38" height="20" fill="#555"/>
+    <rect x="38" width="164" height="20" fill="#EF4444"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="19" y="14">協議</text>
+    <text x="120" y="14">嚴禁商用 | 排除 Anthropic</text>
+  </g>
+</svg>

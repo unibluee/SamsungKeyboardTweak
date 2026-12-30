@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">Samsungキーボードを強化し、良いソフトウェアの作り方を教える</string>
+    <string name="xposed_description">Samsungキーボードの国旗絵文字を復元、Google翻訳の地域制限を解除、翻訳入力欄を空白維持、ツールバーに简/繁切替ボタンを追加し、4言語上限を解除 — Geek Crimes Unit</string>
+
+    <string name="refresh">更新</string>
+    <string name="close">閉じる</string>
+
+    <string name="status_active">モジュール有効</string>
+    <string name="status_inactive">Samsungキーボードで未有効</string>
+    <string name="status_active_detail">Samsungキーボードに適用済み · 設定はリアルタイム反映</string>
+    <string name="status_inactive_detail">LSPosed Managerで有効化し（スコープ：Samsungキーボード）、下の強制停止をタップしてください</string>
+
+    <string name="settings_language_title">言語</string>
+    <string name="lang_system">システムデフォルト</string>
+
+    <string name="section_tweaks">キーボード機能</string>
+
+    <string name="tweak_flags_title">国旗絵文字を復元</string>
+    <string name="tweak_flags_desc">9番目の国旗カテゴリタブを復元し、中国/香港/台湾向けの検索・予測フィルタを解除</string>
+
+    <string name="tweak_translate_region_title">翻訳の地域制限を解除</string>
+    <string name="tweak_translate_region_desc">任意の翻訳プロバイダーを選択可能にし、すべての地域制限をバイパスします</string>
+
+    <string name="tweak_blank_input_title">翻訳入力欄を空白にする</string>
+    <string name="tweak_blank_input_desc">翻訳を開いた際に既存テキストを全選択せず空白のままにする（Samsung AI / Google / Sogou）</string>
+
+    <string name="tweak_trad_shortcut_title">ツールバー简/繁ショートカット</string>
+    <string name="tweak_trad_shortcut_desc">ツールバーに「简 / 繁」ボタンを追加し、繁体字中国語提案を即座に切替</string>
+
+    <string name="tweak_expand_toolbar_title">ツールバーを最大 9 個に拡張</string>
+    <string name="tweak_expand_toolbar_desc">上部ツールバーに 7 個超（最大 9 個）のボタンを配置可能にし、重なりを防ぐため自動で等比縮小します</string>
+
+    <string name="tweak_unlimited_lang_title">4言語上限を解除</string>
+    <string name="tweak_unlimited_lang_desc">Samsungキーボードで5つ以上の入力言語を同時に有効化できるようにする</string>
+
+    <string name="section_module">キーボード制御</string>
+
+    <string name="force_stop_btn">Samsungキーボードを強制停止</string>
+    <string name="force_stop_ok">Samsungキーボードを停止しました — 入力欄を開くと再読み込みされます</string>
+    <string name="force_stop_fallback">Root権限なし — Samsungキーボードのアプリ情報画面を開きました</string>
+
+    <string name="about_title">アプリ情報とライセンス</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">ライセンス：Geek Crimes Unit 非商用・特定主体排除 v1.0（商用禁止 · 出典明記必須 · Anthropic/Claude排除）</string>
+    <string name="about_privacy">プライバシー：権限不要 · テレメトリなし · ローカルプロセス内フックのみ</string>
+</resources>

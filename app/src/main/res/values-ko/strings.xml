@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">삼성 키보드를 강화하여 제대로 된 소프트웨어를 만드는 법을 보여줍니다</string>
+    <string name="xposed_description">삼성 키보드의 모든 국기 이모지 복원, Google 번역 지역 제한 우회, 번역 입력창 빈 상태 유지, 툴바 简/繁 전환 버튼 추가 및 4개 언어 제한 해제 — Geek Crimes Unit</string>
+
+    <string name="refresh">새로고침</string>
+    <string name="close">닫기</string>
+
+    <string name="status_active">모듈 활성화됨</string>
+    <string name="status_inactive">삼성 키보드에서 아직 비활성화됨</string>
+    <string name="status_active_detail">삼성 키보드에 주입됨 · 설정 즉시 반영</string>
+    <string name="status_inactive_detail">LSPosed Manager에서 활성화(범위: 삼성 키보드) 후 아래 강제 중지를 누르세요</string>
+
+    <string name="settings_language_title">언어</string>
+    <string name="lang_system">시스템 기본값</string>
+
+    <string name="section_tweaks">키보드 기능</string>
+
+    <string name="tweak_flags_title">국기 이모지 복원</string>
+    <string name="tweak_flags_desc">9번째 국기 카테고리 탭을 복원하고 중화권 이모지 검색·추천 필터링 제거</string>
+
+    <string name="tweak_translate_region_title">번역 지역 제한 우회</string>
+    <string name="tweak_translate_region_desc">원하는 번역 제공업체를 자유롭게 선택하고 모든 지역 제한을 우회합니다</string>
+
+    <string name="tweak_blank_input_title">번역 입력창 비워두기</string>
+    <string name="tweak_blank_input_desc">번역 실행 시 기존 텍스트를 전체 선택하지 않고 빈 입력창 유지 (Samsung AI / Google / Sogou)</string>
+
+    <string name="tweak_trad_shortcut_title">툴바 简/繁 단축 버튼</string>
+    <string name="tweak_trad_shortcut_desc">키보드 툴바에 简/繁 버튼을 추가하여 번체 중국어 제안을 즉시 전환</string>
+
+    <string name="tweak_expand_toolbar_title">툴바 최대 9개 버튼 확장</string>
+    <string name="tweak_expand_toolbar_desc">상단 툴바에 7개 초과(최대 9개) 버튼을 추가할 수 있으며, 겹치지 않도록 자동 비례 축소합니다</string>
+
+    <string name="tweak_unlimited_lang_title">4개 언어 제한 해제</string>
+    <string name="tweak_unlimited_lang_desc">삼성 키보드에서 4개 이상의 입력 언어를 동시에 활성화할 수 있도록 해제</string>
+
+    <string name="section_module">키보드 제어</string>
+
+    <string name="force_stop_btn">삼성 키보드 강제 중지</string>
+    <string name="force_stop_ok">삼성 키보드가 중지되었습니다 — 입력창을 다시 열면 적용됩니다</string>
+    <string name="force_stop_fallback">루트 권한 없음 — 삼성 키보드 앱 정보 화면을 열었습니다</string>
+
+    <string name="about_title">정보 및 라이선스</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">라이선스: Geek Crimes Unit 비상업·특정 주체 제외 v1.0 (상업적 사용 금지 · 출처 표기 필수 · Anthropic 및 Claude 제외)</string>
+    <string name="about_privacy">개인정보 보호: 권한 요청 없음 · 텔레메트리 없음 · 로컬 프로세스 내 후킹 전용</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">عزّز لوحة مفاتيح سامسونج وأظهر كيفية بناء برمجيات رائعة</string>
+    <string name="xposed_description">استعادة جميع رموز الأعلام، تجاوز القيود الإقليمية لترجمة Google، إبقاء مربع الترجمة فارغاً، إضافة زر 简/繁 وإزالة حد 4 لغات في لوحة مفاتيح سامسونج — Geek Crimes Unit</string>
+
+    <string name="refresh">تحديث</string>
+    <string name="close">إغلاق</string>
+
+    <string name="status_active">الوحدة نشطة</string>
+    <string name="status_inactive">غير نشطة بعد في لوحة مفاتيح سامسونج</string>
+    <string name="status_active_detail">تم الحقن في لوحة مفاتيح سامسونج · الإعدادات تعمل فوراً</string>
+    <string name="status_inactive_detail">فعّلها في LSPosed Manager (النطاق: لوحة مفاتيح سامسونج)، ثم اضغط إيقاف إجباري أدناه</string>
+
+    <string name="settings_language_title">اللغة</string>
+    <string name="lang_system">افتراضي النظام</string>
+
+    <string name="section_tweaks">تعديلات لوحة المفاتيح</string>
+
+    <string name="tweak_flags_title">استعادة رموز الأعلام</string>
+    <string name="tweak_flags_desc">استعادة تبويب الأعلام التاسع وإزالة تصفية الصين/هونغ كونغ/تايوان في البحث والتوقعات</string>
+
+    <string name="tweak_translate_region_title">تجاوز القيد الإقليمي للترجمة</string>
+    <string name="tweak_translate_region_desc">يتيح اختيار أي مزود ترجمة وتجاوز جميع القيود الإقليمية</string>
+
+    <string name="tweak_blank_input_title">مربع ترجمة فارغ</string>
+    <string name="tweak_blank_input_desc">إبقاء مربع الترجمة فارغاً عند فتحه بدلاً من تحديد النص الموجود تلقائياً (Samsung AI / Google / Sogou)</string>
+
+    <string name="tweak_trad_shortcut_title">اختصار 简/繁 في الشريط</string>
+    <string name="tweak_trad_shortcut_desc">إضافة زر سريع 简/繁 في شريط الأدوات لتبديل الصينية التقليدية فوراً</string>
+
+    <string name="tweak_expand_toolbar_title">توسيع الشريط حتى 9 أزرار</string>
+    <string name="tweak_expand_toolbar_desc">يتيح إضافة أكثر من 7 أزرار (حتى 9) إلى شريط الأدوات العلوي مع تصغير متناسب لمنع التداخل</string>
+
+    <string name="tweak_unlimited_lang_title">إزالة حد 4 لغات</string>
+    <string name="tweak_unlimited_lang_desc">السماح بتفعيل أكثر من 4 لغات إدخال في وقت واحد في لوحة مفاتيح سامسونج</string>
+
+    <string name="section_module">التحكم في لوحة المفاتيح</string>
+
+    <string name="force_stop_btn">إيقاف إجباري للوحة مفاتيح سامسونج</string>
+    <string name="force_stop_ok">تم إيقاف لوحة مفاتيح سامسونج — افتح أي حقل نصي لإعادة التحميل</string>
+    <string name="force_stop_fallback">لا توجد صلاحية روت — تم فتح معلومات تطبيق لوحة مفاتيح سامسونج</string>
+
+    <string name="about_title">حول والترخيص</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">الترخيص: Geek Crimes Unit غير تجاري واستثناء كيانات v1.0 (غير تجاري · الإسناد مطلوب · يستثني Anthropic وClaude)</string>
+    <string name="about_privacy">الخصوصية: صفر أذونات · لا تتبع · تعديل محلي داخل العملية فقط</string>
+</resources>

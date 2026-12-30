@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">增強你的三星鍵盤，教韓國人怎麼做好軟件</string>
+    <string name="xposed_description">恢復三星鍵盤全部旗幟表情、繞過翻譯地區限制、翻譯框初始空白、工具列一鍵切換繁簡（簡/繁）、破除四門語言上限 — Geek Crimes Unit 極客重案組</string>
+
+    <string name="refresh">刷新</string>
+    <string name="close">關閉</string>
+
+    <string name="status_active">模組已生效</string>
+    <string name="status_inactive">尚未在三星鍵盤中生效</string>
+    <string name="status_active_detail">已成功注入三星鍵盤 · 開關即時生效</string>
+    <string name="status_inactive_detail">請在 LSPosed 管理器勾選「三星鍵盤」作用域，然後點擊下方強行停止鍵盤</string>
+
+    <string name="settings_language_title">語言設定</string>
+    <string name="lang_system">跟隨系統</string>
+
+    <string name="section_tweaks">鍵盤破甲功能</string>
+
+    <string name="tweak_flags_title">恢復旗幟表情功能</string>
+    <string name="tweak_flags_desc">還原第 9 個旗幟分類頁籤，並解除中港台地區對表情搜尋與候選詞中旗幟的屏蔽</string>
+
+    <string name="tweak_translate_region_title">繞過翻譯地區限制</string>
+    <string name="tweak_translate_region_desc">允許用戶選擇任意的翻譯提供商，並且繞過所有區域限制</string>
+
+    <string name="tweak_blank_input_title">翻譯框初始空白</string>
+    <string name="tweak_blank_input_desc">打開翻譯時不再自動全選已上屏文字，保持輸入框空白（適用於三星本地 / Google / 搜狗翻譯）</string>
+
+    <string name="tweak_trad_shortcut_title">工具列繁簡轉換快捷鍵</string>
+    <string name="tweak_trad_shortcut_desc">在工具列加入「简 / 繁」快捷按鈕，點擊即時切換 Suggest Trad. Chinese 狀態</string>
+
+    <string name="tweak_expand_toolbar_title">工具欄擴容至 9 顆控件</string>
+    <string name="tweak_expand_toolbar_desc">允許在頂部工具欄拖入超過 7 個控件（最多支援 9 個），超過 7 個時自動等比例縮小避免重疊</string>
+
+    <string name="tweak_unlimited_lang_title">破除四門語言上限</string>
+    <string name="tweak_unlimited_lang_desc">解除三星鍵盤最多只能同時啟用 4 門輸入語言的限制</string>
+
+    <string name="section_module">鍵盤控制</string>
+
+    <string name="force_stop_btn">強行停止三星鍵盤</string>
+    <string name="force_stop_ok">已強行停止三星鍵盤，重新點擊輸入框即可生效</string>
+    <string name="force_stop_fallback">未取得 Root 權限，已為你開啟三星鍵盤應用資訊頁</string>
+
+    <string name="about_title">關於與授權協議</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">協議：極客重案組非商業暨排除特定實體協議 v1.0（嚴禁商用 · 二改須署名 · 排除 Anthropic 及 Claude）</string>
+    <string name="about_privacy">隱私保證：零權限申請 · 零數據收集 · 純本機進程內即時生效</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">Улучшите Клавиатуру Samsung и покажите, как делать качественный софт</string>
+    <string name="xposed_description">Восстанавливает все эмодзи флагов, обходит региональные ограничения Google Переводчика, оставляет поле перевода пустым, добавляет кнопку 简/繁 и снимает лимит в 4 языка — Geek Crimes Unit</string>
+
+    <string name="refresh">Обновить</string>
+    <string name="close">Закрыть</string>
+
+    <string name="status_active">Модуль активен</string>
+    <string name="status_inactive">Пока не активен в Клавиатуре Samsung</string>
+    <string name="status_active_detail">Внедрён в Клавиатуру Samsung · Настройки применяются мгновенно</string>
+    <string name="status_inactive_detail">Включите в LSPosed Manager (область: Клавиатура Samsung) и нажмите Остановить ниже</string>
+
+    <string name="settings_language_title">Язык</string>
+    <string name="lang_system">Системный</string>
+
+    <string name="section_tweaks">Функции клавиатуры</string>
+
+    <string name="tweak_flags_title">Восстановить эмодзи флагов</string>
+    <string name="tweak_flags_desc">Возвращает 9-ю вкладку «Флаги» и снимает фильтрацию Китай/Гонконг/Тайвань в поиске и подсказках</string>
+
+    <string name="tweak_translate_region_title">Обход региональной блокировки перевода</string>
+    <string name="tweak_translate_region_desc">Позволяет выбрать любого провайдера перевода и обойти все региональные ограничения</string>
+
+    <string name="tweak_blank_input_title">Пустое поле перевода</string>
+    <string name="tweak_blank_input_desc">Оставляет поле перевода пустым при открытии вместо выделения всего текста (Samsung AI / Google / Sogou)</string>
+
+    <string name="tweak_trad_shortcut_title">Кнопка 简/繁 на панели</string>
+    <string name="tweak_trad_shortcut_desc">Добавляет кнопку 简/繁 на панель инструментов для мгновенного переключения традиционного китайского</string>
+
+    <string name="tweak_expand_toolbar_title">Расширить панель до 9 кнопок</string>
+    <string name="tweak_expand_toolbar_desc">Позволяет разместить более 7 кнопок (до 9) на верхней панели с пропорциональным масштабированием без наложения</string>
+
+    <string name="tweak_unlimited_lang_title">Снять лимит в 4 языка</string>
+    <string name="tweak_unlimited_lang_desc">Позволяет одновременно включать более 4 языков ввода в Клавиатуре Samsung</string>
+
+    <string name="section_module">Управление клавиатурой</string>
+
+    <string name="force_stop_btn">Принудительно остановить Клавиатуру Samsung</string>
+    <string name="force_stop_ok">Клавиатура Samsung остановлена — откройте любое поле ввода для перезапуска</string>
+    <string name="force_stop_fallback">Нет root-доступа — открыты сведения о Клавиатуре Samsung</string>
+
+    <string name="about_title">О модуле и лицензии</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">Лицензия: Geek Crimes Unit Non-Commercial &amp; Entity-Excluded v1.0 (Некоммерческая · Указание авторства · Исключает Anthropic и Claude)</string>
+    <string name="about_privacy">Конфиденциальность: Ноль разрешений · Без телеметрии · Только локальные хуки</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">Nâng cấp Bàn phím Samsung của bạn — chỉ cách làm phần mềm tốt hơn</string>
+    <string name="xposed_description">Khôi phục tất cả biểu tượng cờ, bỏ qua chặn vùng Google Dịch, giữ ô nhập dịch trống, thêm nút nhanh 简/繁 và gỡ giới hạn 4 ngôn ngữ trên Bàn phím Samsung — Geek Crimes Unit</string>
+
+    <string name="refresh">Làm mới</string>
+    <string name="close">Đóng</string>
+
+    <string name="status_active">Mô-đun đang hoạt động</string>
+    <string name="status_inactive">Chưa hoạt động trong Bàn phím Samsung</string>
+    <string name="status_active_detail">Đã tiêm vào Bàn phím Samsung · Cài đặt áp dụng tức thì</string>
+    <string name="status_inactive_detail">Bật trong LSPosed Manager (phạm vi: Bàn phím Samsung), sau đó nhấn Buộc dừng bên dưới</string>
+
+    <string name="settings_language_title">Ngôn ngữ</string>
+    <string name="lang_system">Mặc định hệ thống</string>
+
+    <string name="section_tweaks">Tinh chỉnh bàn phím</string>
+
+    <string name="tweak_flags_title">Khôi phục biểu tượng cờ</string>
+    <string name="tweak_flags_desc">Khôi phục thẻ danh mục Cờ thứ 9 và gỡ bộ lọc Trung Quốc/HK/Đài Loan trong tìm kiếm &amp; gợi ý</string>
+
+    <string name="tweak_translate_region_title">Bỏ qua chặn vùng dịch thuật</string>
+    <string name="tweak_translate_region_desc">Cho phép chọn bất kỳ nhà cung cấp dịch thuật nào và bỏ qua mọi giới hạn khu vực</string>
+
+    <string name="tweak_blank_input_title">Ô nhập dịch trống</string>
+    <string name="tweak_blank_input_desc">Giữ ô dịch trống khi mở thay vì tự động chọn toàn bộ văn bản hiện có (Samsung AI / Google / Sogou)</string>
+
+    <string name="tweak_trad_shortcut_title">Phím tắt 简/繁 trên thanh công cụ</string>
+    <string name="tweak_trad_shortcut_desc">Thêm nút nhanh 简/繁 trên thanh công cụ để chuyển đổi chữ Trung phồn thể tức thì</string>
+
+    <string name="tweak_expand_toolbar_title">Mở rộng thanh công cụ tối đa 9 nút</string>
+    <string name="tweak_expand_toolbar_desc">Cho phép thêm hơn 7 nút (tối đa 9 nút) vào thanh công cụ trên cùng với tự động thu nhỏ tỷ lệ tránh chồng lấn</string>
+
+    <string name="tweak_unlimited_lang_title">Gỡ giới hạn 4 ngôn ngữ</string>
+    <string name="tweak_unlimited_lang_desc">Mở khóa bật đồng thời hơn 4 ngôn ngữ nhập liệu trên Bàn phím Samsung</string>
+
+    <string name="section_module">Điều khiển bàn phím</string>
+
+    <string name="force_stop_btn">Buộc dừng Bàn phím Samsung</string>
+    <string name="force_stop_ok">Đã dừng Bàn phím Samsung — mở lại ô nhập bất kỳ để tải lại</string>
+    <string name="force_stop_fallback">Không có quyền root — đã mở Thông tin ứng dụng Bàn phím Samsung</string>
+
+    <string name="about_title">Giới thiệu &amp; Giấy phép</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">Giấy phép: Geek Crimes Unit Phi thương mại &amp; Loại trừ thực thể v1.0 (Không thương mại · Bắt buộc ghi nguồn · Loại trừ Anthropic &amp; Claude)</string>
+    <string name="about_privacy">Quyền riêng tư: Không xin quyền · Không thu thập dữ liệu · Chỉ hook cục bộ trong tiến trình</string>
+</resources>

@@ -1,0 +1,3 @@
+-keep class io.github.unibluee.samsungkeyboardtweak.xposed.** { *; }
+-keep class io.github.unibluee.samsungkeyboardtweak.SettingsProvider { *; }
+-keep class de.robv.android.xposed.** { *; }

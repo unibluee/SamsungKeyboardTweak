@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">Supercharge your Samsung Keyboard — teaching Koreans how to build great software</string>
+    <string name="xposed_description">Restore all flag emojis, bypass Google Translate region blocks, keep translate input blank, add a toolbar 简/繁 shortcut, and remove the 4-language limit in Samsung Keyboard — Geek Crimes Unit</string>
+
+    <string name="refresh">Refresh</string>
+    <string name="close">Close</string>
+
+    <string name="status_active">Module Active</string>
+    <string name="status_inactive">Not Yet Active in Samsung Keyboard</string>
+    <string name="status_active_detail">Hooked into Samsung Keyboard · Settings sync live</string>
+    <string name="status_inactive_detail">Enable in LSPosed Manager (scope: Samsung Keyboard), then tap Force-Stop below</string>
+
+    <string name="settings_language_title">Language</string>
+    <string name="lang_system">System Default</string>
+
+    <string name="section_tweaks">Keyboard Tweaks</string>
+
+    <string name="tweak_flags_title">Restore Flag Emojis</string>
+    <string name="tweak_flags_desc">Restore the 9th Flags category tab and remove China/HK/TW filtering in emoji search &amp; predictions</string>
+
+    <string name="tweak_translate_region_title">Bypass Translate Region Lock</string>
+    <string name="tweak_translate_region_desc">Allow users to choose any translation provider and bypass all region restrictions</string>
+
+    <string name="tweak_blank_input_title">Blank Translate Input Box</string>
+    <string name="tweak_blank_input_desc">Keep the translation box empty when opened instead of auto-selecting existing text (Samsung AI / Google / Sogou)</string>
+
+    <string name="tweak_trad_shortcut_title">Toolbar 简/繁 Shortcut</string>
+    <string name="tweak_trad_shortcut_desc">Add a 简/繁 quick button on the keyboard toolbar to toggle Suggest Trad. Chinese instantly</string>
+
+    <string name="tweak_expand_toolbar_title">Expand Toolbar up to 9 Buttons</string>
+    <string name="tweak_expand_toolbar_desc">Allow adding more than 7 buttons to the top toolbar (supports up to 9) with proportional auto-scaling to prevent overlap</string>
+
+    <string name="tweak_unlimited_lang_title">Remove 4-Language Limit</string>
+    <string name="tweak_unlimited_lang_desc">Unlock adding more than 4 input languages simultaneously in Samsung Keyboard</string>
+
+    <string name="section_module">Keyboard Control</string>
+
+    <string name="force_stop_btn">Force-Stop Samsung Keyboard</string>
+    <string name="force_stop_ok">Samsung Keyboard stopped — reopen any text field to reload</string>
+    <string name="force_stop_fallback">No root shell — opened Samsung Keyboard App Info</string>
+
+    <string name="about_title">About &amp; License</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">License: Geek Crimes Unit Non-Commercial &amp; Entity-Excluded v1.0 (No Commercial · Attribution Required · Excludes Anthropic &amp; Claude)</string>
+    <string name="about_privacy">Privacy: Zero Android Permissions · No Telemetry · Local In-Process Hooks Only</string>
+</resources>

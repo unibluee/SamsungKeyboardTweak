@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">Turbine seu Teclado Samsung e mostre como fazer um bom software</string>
+    <string name="xposed_description">Restaura todos os emojis de bandeiras, contorna bloqueios regionais do Google Tradutor, mantém o campo de tradução vazio, adiciona atalho 简/繁 e remove o limite de 4 idiomas — Geek Crimes Unit</string>
+
+    <string name="refresh">Atualizar</string>
+    <string name="close">Fechar</string>
+
+    <string name="status_active">Módulo ativo</string>
+    <string name="status_inactive">Ainda não ativo no Teclado Samsung</string>
+    <string name="status_active_detail">Injetado no Teclado Samsung · Configurações sincronizadas em tempo real</string>
+    <string name="status_inactive_detail">Ative no LSPosed Manager (escopo: Teclado Samsung) e toque em Forçar parada abaixo</string>
+
+    <string name="settings_language_title">Idioma</string>
+    <string name="lang_system">Padrão do sistema</string>
+
+    <string name="section_tweaks">Ajustes do teclado</string>
+
+    <string name="tweak_flags_title">Restaurar emojis de bandeiras</string>
+    <string name="tweak_flags_desc">Restaura a 9ª aba de Bandeiras e remove a filtragem regional China/HK/TW na busca e previsões</string>
+
+    <string name="tweak_translate_region_title">Contornar bloqueio regional do tradutor</string>
+    <string name="tweak_translate_region_desc">Permite escolher qualquer provedor de tradução e contornar todas as restrições regionais</string>
+
+    <string name="tweak_blank_input_title">Campo de tradução em branco</string>
+    <string name="tweak_blank_input_desc">Mantém o campo de tradução vazio ao abrir em vez de selecionar todo o texto existente (Samsung AI / Google / Sogou)</string>
+
+    <string name="tweak_trad_shortcut_title">Atalho 简/繁 na barra</string>
+    <string name="tweak_trad_shortcut_desc">Adiciona um botão rápido 简/繁 na barra para alternar chinês tradicional instantaneamente</string>
+
+    <string name="tweak_expand_toolbar_title">Expandir barra para até 9 botões</string>
+    <string name="tweak_expand_toolbar_desc">Permite adicionar mais de 7 botões (até 9) à barra superior com escala proporcional para evitar sobreposição</string>
+
+    <string name="tweak_unlimited_lang_title">Remover limite de 4 idiomas</string>
+    <string name="tweak_unlimited_lang_desc">Libera a ativação simultânea de mais de 4 idiomas de entrada no Teclado Samsung</string>
+
+    <string name="section_module">Controle do teclado</string>
+
+    <string name="force_stop_btn">Forçar parada do Teclado Samsung</string>
+    <string name="force_stop_ok">Teclado Samsung parado — abra qualquer campo de texto para recarregar</string>
+    <string name="force_stop_fallback">Sem acesso root — informações do app Teclado Samsung abertas</string>
+
+    <string name="about_title">Sobre e licença</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">Licença: Geek Crimes Unit Não Comercial e Exclusão de Entidades v1.0 (Sem uso comercial · Atribuição obrigatória · Exclui Anthropic e Claude)</string>
+    <string name="about_privacy">Privacidade: Zero permissões · Sem telemetria · Apenas hooks locais em processo</string>
+</resources>

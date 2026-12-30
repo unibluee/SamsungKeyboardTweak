@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung Keyboard Tweak 三星鍵盤破甲</string>
+    <string name="app_subtitle">Verbessere deine Samsung-Tastatur und zeige, wie gute Software entsteht</string>
+    <string name="xposed_description">Stellt alle Flaggen-Emojis wieder her, umgeht Google-Übersetzer-Regionssperren, hält das Übersetzungsfeld leer, fügt einen 简/繁-Schnellschalter hinzu und hebt das 4-Sprachen-Limit auf — Geek Crimes Unit</string>
+
+    <string name="refresh">Aktualisieren</string>
+    <string name="close">Schließen</string>
+
+    <string name="status_active">Modul aktiv</string>
+    <string name="status_inactive">In Samsung-Tastatur noch nicht aktiv</string>
+    <string name="status_active_detail">In Samsung-Tastatur injiziert · Einstellungen sofort wirksam</string>
+    <string name="status_inactive_detail">In LSPosed Manager aktivieren (Bereich: Samsung-Tastatur) und unten Beenden erzwingen antippen</string>
+
+    <string name="settings_language_title">Sprache</string>
+    <string name="lang_system">Systemstandard</string>
+
+    <string name="section_tweaks">Tastatur-Anpassungen</string>
+
+    <string name="tweak_flags_title">Flaggen-Emojis wiederherstellen</string>
+    <string name="tweak_flags_desc">Stellt den 9. Flaggen-Tab wieder her und entfernt den China/HK/TW-Filter in Suche &amp; Vorschlägen</string>
+
+    <string name="tweak_translate_region_title">Übersetzer-Regionssperre umgehen</string>
+    <string name="tweak_translate_region_desc">Ermöglicht die freie Wahl des Übersetzungsanbieters und umgeht alle Regionssperren</string>
+
+    <string name="tweak_blank_input_title">Leeres Übersetzungsfeld</string>
+    <string name="tweak_blank_input_desc">Hält das Übersetzungsfeld beim Öffnen leer, statt vorhandenen Text zu markieren (Samsung AI / Google / Sogou)</string>
+
+    <string name="tweak_trad_shortcut_title">Symbolleisten-Kurzbefehl 简/繁</string>
+    <string name="tweak_trad_shortcut_desc">Fügt einen 简/繁-Button in der Symbolleiste hinzu, um traditionelles Chinesisch sofort umzuschalten</string>
+
+    <string name="tweak_expand_toolbar_title">Symbolleiste auf bis zu 9 Buttons erweitern</string>
+    <string name="tweak_expand_toolbar_desc">Erlaubt mehr als 7 Buttons (bis zu 9) in der oberen Leiste mit proportionaler Skalierung ohne Überlappung</string>
+
+    <string name="tweak_unlimited_lang_title">4-Sprachen-Limit aufheben</string>
+    <string name="tweak_unlimited_lang_desc">Ermöglicht mehr als 4 gleichzeitige Eingabesprachen in der Samsung-Tastatur</string>
+
+    <string name="section_module">Tastatursteuerung</string>
+
+    <string name="force_stop_btn">Samsung-Tastatur stoppen erzwingen</string>
+    <string name="force_stop_ok">Samsung-Tastatur gestoppt — Textfeld erneut öffnen zum Neuladen</string>
+    <string name="force_stop_fallback">Kein Root-Zugriff — App-Info der Samsung-Tastatur geöffnet</string>
+
+    <string name="about_title">Über &amp; Lizenz</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
+    <string name="about_license">Lizenz: Geek Crimes Unit Nicht-Kommerziell &amp; Entitätsausschluss v1.0 (Nicht kommerziell · Namensnennung erforderlich · Schließt Anthropic &amp; Claude aus)</string>
+    <string name="about_privacy">Datenschutz: Keine Berechtigungen · Keine Telemetrie · Nur lokale In-Process-Hooks</string>
+</resources>
